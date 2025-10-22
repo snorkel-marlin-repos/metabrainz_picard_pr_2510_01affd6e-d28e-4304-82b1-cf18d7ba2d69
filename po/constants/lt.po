@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: picard 2.9.1\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2023-08-24 09:20+0200\n"
-"PO-Revision-Date: 2024-06-11 13:42+0000\n"
+"PO-Revision-Date: 2024-06-02 02:42+0000\n"
 "Last-Translator: Vaclovas Intas <gateway_31@protonmail.com>\n"
 "Language-Team: Lithuanian <https://translations.metabrainz.org/projects/"
 "picard/3/constants/lt/>\n"
@@ -25,15 +25,15 @@ msgstr ""
 
 #: picard/const/__init__.py:169 picard/const/__init__.py:171
 msgid "Stable releases only"
-msgstr "Tik stabilios leidimai"
+msgstr "Tik stabilios versijos"
 
 #: picard/const/__init__.py:175 picard/const/__init__.py:177
 msgid "Stable and Beta releases"
-msgstr "Stabilios ir Beta leidimai"
+msgstr "Stabilios ir Beta versijos"
 
 #: picard/const/__init__.py:181 picard/const/__init__.py:183
 msgid "Stable, Beta and Dev releases"
-msgstr "Stabilios, Beta ir Dev leidimai"
+msgstr "Stabilios, Beta ir Dev versijos"
 
 #: picard/const/__init__.py:199 picard/const/__init__.py:201
 msgid "My script"
@@ -54,85 +54,85 @@ msgstr "{title} ({count})"
 #: picard/const/languages.py:29 picard/const/locales.py:48
 #: picard/const/scripts.py:29
 msgid "Arabic"
-msgstr "arabų"
+msgstr "Arabų k."
 
 #: picard/const/languages.py:32 picard/const/locales.py:147
 msgid "Catalan"
-msgstr "katalonų k."
+msgstr "Katalonų k."
 
 #: picard/const/languages.py:33 picard/const/locales.py:177
 msgid "Czech"
-msgstr "čekų k."
+msgstr "Čekų k."
 
 #: picard/const/languages.py:35 picard/const/locales.py:185
 msgid "Danish"
-msgstr "danų k."
+msgstr "Danų k."
 
 #: picard/const/languages.py:36 picard/const/locales.py:190
 msgid "German"
-msgstr "vokiečių k."
+msgstr "Vokiečių k."
 
 #: picard/const/languages.py:37 picard/const/locales.py:193
 msgid "German (Switzerland)"
-msgstr "vokiečių k. (Šveicarija)"
+msgstr "Vokiečių k. (Šveicarija)"
 
 #: picard/const/languages.py:38 picard/const/locales.py:217
 #: picard/const/scripts.py:26
 msgid "Greek"
-msgstr "graikų"
+msgstr "Graikų k."
 
 #: picard/const/languages.py:39 picard/const/locales.py:221
 msgid "English"
-msgstr "anglų k."
+msgstr "Anglų k."
 
 #: picard/const/languages.py:40 picard/const/locales.py:229
 msgid "English (Australia)"
-msgstr "anglų k. (Australija)"
+msgstr "Anglų k. (Australija)"
 
 #: picard/const/languages.py:41 picard/const/locales.py:237
 msgid "English (Canada)"
-msgstr "anglų k. (Kanada)"
+msgstr "Anglų k. (Kanada)"
 
 #: picard/const/languages.py:42 picard/const/locales.py:255
 msgid "English (United Kingdom)"
-msgstr "anglų k. (Jungtinė Karalystė)"
+msgstr "Anglų k. (Jungtinė Karalystė)"
 
 #: picard/const/languages.py:44 picard/const/locales.py:334
 msgid "Spanish"
-msgstr "ispanų k."
+msgstr "Ispanų k."
 
 #: picard/const/languages.py:45 picard/const/locales.py:363
 msgid "Estonian"
-msgstr "estų k."
+msgstr "Estų k."
 
 #: picard/const/languages.py:47 picard/const/locales.py:399
 msgid "Finnish"
-msgstr "suomių k."
+msgstr "Suomių k."
 
 #: picard/const/languages.py:49 picard/const/locales.py:406
 msgid "French"
-msgstr "prancūzų k."
+msgstr "Prancūzų k."
 
 #: picard/const/languages.py:50 picard/const/locales.py:412
 msgid "French (Canada)"
-msgstr "prancūzų k. (Kanada)"
+msgstr "Prancūzų k. (Kanada)"
 
 #: picard/const/languages.py:52 picard/const/locales.py:469
 msgid "Galician"
-msgstr "galisų k."
+msgstr "Galisų k."
 
 #: picard/const/languages.py:53 picard/const/locales.py:497
 #: picard/const/scripts.py:30
 msgid "Hebrew"
-msgstr "hebrajų"
+msgstr "Hebrajų k."
 
 #: picard/const/languages.py:55 picard/const/locales.py:511
 msgid "Hungarian"
-msgstr "vengrų k."
+msgstr "Vengrų k."
 
 #: picard/const/languages.py:57 picard/const/locales.py:526
 msgid "Icelandic"
-msgstr "islandų k."
+msgstr "Islandų k."
 
 #: picard/const/languages.py:58 picard/const/locales.py:528
 msgid "Italian"
